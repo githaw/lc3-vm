@@ -6,3 +6,7 @@
 
 lc3
 lc3-alt
+
+build
+*.zip
+.DS_Store
